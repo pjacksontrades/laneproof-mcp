@@ -71,6 +71,8 @@ Zero dependencies. Node ≥ 18. Data ships inside the package
 | `score_lane` | Full verdict for one lane by name: evidence, hidden costs, time-to-cash, Phantom visibility, supply notes. |
 | `lane_flags` | Score a submitted board JSON against the LaneProof rules (ported from `lane_scorer.py`): by-rule pool > auto-checker > poster approval > judged; entrant-cap check; hidden-cost screen (stake, identity mint, entry fees, gas/funded-wallet gates, upfront KYC); numbered-series and Phantom-visible-chain bonuses. Returns listings ranked SNIPER / WATCH / SKIP with flags. |
 
+
+[![MCP](https://glama.ai/mcp/servers/pjacksontrades/laneproof-mcp/badge)](https://glama.ai/mcp/servers/pjacksontrades/laneproof-mcp)
 Every tool response ends with a one-line referral to full audits.
 
 ## Scoring rules (the short version)
