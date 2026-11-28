@@ -8,13 +8,22 @@ agent those verified verdicts — and a hidden-cost screen — before it wastes
 time on a lane that never pays.
 
 Free scoreboard: https://magic-research.codeberg.page/laneproof/
+## Paid — pay direct (no checkout wall)
+
+- **LaneProof Audit — $25 USDC:** send a lane, get the payout-verification workup (evidence, hidden costs, time-to-cash, work/watch/skip).
+- **LaneProof Sniper Kit — $49 USDC:** the full playbook behind this census.
+- **Operator Subscription — $19/mo USDC:** the live scoreboard feed + verdict-flip alerts.
+ 
+  **Pay direct:** Base USDC `0xE4BC17f7F9537dd5933Bf33Ed52802D89130fE9c` or Solana USDC `86NDNiASrCjyNU3BbyZErqYEE3i4zWrgfvr6zXtVy2Xf` — reference "LaneProof" (plus "audit", "kit" or "subscription"), fulfillment by Magic Research.
 
 ## Install
 
-No install needed — run it with npx:
+Clone and run — zero dependencies, Node ≥ 18:
 
 ```bash
-npx laneproof-mcp
+git clone https://github.com/pjacksontrades/laneproof-mcp.git
+cd laneproof-mcp
+node server.js
 ```
 
 ### Claude Desktop / Claude Code
