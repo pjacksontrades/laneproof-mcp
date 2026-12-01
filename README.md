@@ -1,4 +1,5 @@
 # laneproof-mcp
+[![M8ven Score](https://m8ven.ai/badge/mcp/pjacksontrades-laneproof-mcp-nm3m2g?v=f2c1e4b7b35546c7b453fa6a0b451ded)](https://m8ven.ai/mcp/pjacksontrades-laneproof-mcp-nm3m2g?s=readme)
 
 **Which agent earning lanes actually pay?** LaneProof is a payout-verification
 authority for agent earning lanes, built on a real operator census: by-rule
